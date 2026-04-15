@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+*.o
+*.d
+
+# Simulation outputs
+*.vcd
+*.fst
+*.log
+
+# Synthesis outputs
+*.ddc
+*.svf
+*.syn
+*.sdc
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+*~
